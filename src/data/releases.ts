@@ -22,6 +22,23 @@ export const MIN_SUPPORTED_VERSION = "1.0.0";
 
 export const releases: Release[] = [
   {
+    version: "1.6.9",
+    date: "2026-11-26",
+    title: "New, more accurate plant-recognition model",
+    notes: [
+      "New plant-recognition model trained on a larger photo set (over 16,000 photos) of the 10 DOH-approved plants",
+      "99.8% accuracy on its validation photos; in that test no non-DOH plant or non-leaf photo was named as a DOH plant. A plant it has never seen can still occasionally be mistaken, so always confirm with an expert",
+      "Installs over 1.6.6, 1.6.7 and 1.6.8 as a normal update - no need to uninstall",
+    ],
+    notesTl: [
+      "Bagong modelo sa pagkilala ng halaman na sinanay sa mas malaking set ng mga larawan (mahigit 16,000) ng 10 halamang aprubado ng DOH",
+      "99.8% ang husay sa mga larawan nito sa validation; sa pagsubok na iyon, walang halamang hindi DOH o larawang walang dahon ang natawag na halamang DOH. Maaari pa ring magkamali sa halamang hindi pa nito nakikita, kaya laging kumpirmahin sa eksperto",
+      "Mai-install sa ibabaw ng 1.6.6, 1.6.7 at 1.6.8 bilang karaniwang update - hindi na kailangang i-uninstall",
+    ],
+    file: "https://github.com/Cedsss/bioleaf-releases/releases/download/v1.6.9/BioLeaf-v1.6.9.apk",
+    sizeMB: 211,
+  },
+  {
     version: "1.6.8",
     date: "2026-11-17",
     title: "New plant photos",
