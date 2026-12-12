@@ -1,6 +1,6 @@
 {
-  "version": 1793172635,
-  "updatedAt": "2026-10-28",
+  "version": 1797085569,
+  "updatedAt": "2026-12-12",
   "plants": [
     {
       "id": "peperomia_pellucida",
@@ -25,7 +25,7 @@
         "Also, the doctor may advise boiling 1½ glasses (or 3 cups), not crammed, of pansit-pansitan in 2 glasses of water until the water reduces to half (boil for around 15 minutes), and drink the ⅓ glass of boiled water thrice in the day after eating."
       ],
       "healthBenefits": [
-        "Antibacterial, anticancer, antioxidant, depressant, anti-gout (Philippine setting)"
+        "Traditionally used for gout, high uric acid, kidney disorders, and rheumatic pain."
       ],
       "sideEffects": [
         "Individuals with existing kidney disease, pregnant or breastfeeding women, or those taking medications should consult a healthcare professional before use."
@@ -44,7 +44,7 @@
         "Uminom ng ⅓ baso ng pinakuluang tubig nang tatlong beses sa isang araw pagkatapos kumain."
       ],
       "healthBenefitsFil": [
-        "May mga katangiang antibacterial (panlaban sa bakterya), anticancer (panlaban sa kanser), antioxidant (panlaban sa oxidative stress), depressant, at anti-gout (panlaban sa gout) sa konteksto ng Pilipinas."
+        "Tradisyonal na ginagamit para sa gout, mataas na uric acid, sakit sa bato, at pananakit dahil sa rayuma."
       ],
       "sideEffectsFil": [
         "Ang mga taong may sakit sa bato, mga buntis o nagpapasusong babae, o mga taong umiinom ng mga gamot ay dapat kumonsulta muna sa healthcare professional bago gamitin."
@@ -84,8 +84,7 @@
         "4. Drink. If stomach pain symptoms persist, consult your doctor."
       ],
       "healthBenefits": [
-        "Helps relieve stomach ache, abdominal pain, and diarrhea.",
-        "Caries-preventive, antispasmodic (Philippine setting)."
+        "Traditionally used for stomachache, abdominal pain, and diarrhea; also used as a mouthwash to help prevent tooth decay."
       ],
       "sideEffects": [
         "Not recommended for children below seven years old unless advised by a healthcare professional. Individuals with known allergies to the plant should avoid its use."
@@ -107,7 +106,7 @@
         "Inumin. Kung magpatuloy ang pananakit ng tiyan, kumonsulta sa doktor."
       ],
       "healthBenefitsFil": [
-        "Nakatutulong sa pagpapagaan ng pananakit ng tiyan, pananakit ng sikmura, at pagtatae. May mga katangiang nakakatulong sa pag-iwas sa pagkabulok ng ngipin at antispasmodic (nakakatulong sa pag-alis ng pulikat o pamumulikat) sa konteksto ng Pilipinas."
+        "Tradisyonal na ginagamit para sa pananakit ng tiyan at sikmura at pagtatae; ginagamit din bilang pangmumog upang makatulong maiwasan ang pagkabulok ng ngipin."
       ],
       "sideEffectsFil": [
         "Hindi inirerekomenda para sa mga batang wala pang 7 taong gulang, maliban kung ipinayo ng healthcare professional. Ang mga taong may kilalang allergy sa halamang ito ay dapat umiwas sa paggamit nito."
