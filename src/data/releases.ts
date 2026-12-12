@@ -22,6 +22,23 @@ export const MIN_SUPPORTED_VERSION = "1.0.0";
 
 export const releases: Release[] = [
   {
+    version: "1.7.1",
+    date: "2026-12-12",
+    title: "Updated plant health benefits",
+    notes: [
+      "Health benefits for all 10 plants are rewritten from the latest DOH-PITAHC plant information, in English and Tagalog",
+      "Fixed the cut-off safety reminder on the Lagundi page",
+      "Installs over 1.6.6 to 1.7.0 as a normal update - no need to uninstall",
+    ],
+    notesTl: [
+      "Isinulat muli ang mga benepisyo sa kalusugan ng lahat ng 10 halaman batay sa pinakabagong impormasyon ng DOH-PITAHC, sa Ingles at Tagalog",
+      "Inayos ang naputol na paalala sa kaligtasan sa pahina ng Lagundi",
+      "Mai-install sa ibabaw ng 1.6.6 hanggang 1.7.0 bilang karaniwang update - hindi na kailangang i-uninstall",
+    ],
+    file: "https://github.com/Cedsss/bioleaf-releases/releases/download/v1.7.1/BioLeaf-v1.7.1.apk",
+    sizeMB: 211,
+  },
+  {
     version: "1.7.0",
     date: "2026-12-12",
     title: "Warnings for poisonous look-alike plants",
