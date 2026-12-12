@@ -22,6 +22,21 @@ export const MIN_SUPPORTED_VERSION = "1.0.0";
 
 export const releases: Release[] = [
   {
+    version: "1.7.2",
+    date: "2026-12-12",
+    title: "Lighter warning boxes",
+    notes: [
+      "Warning and disclaimer boxes are now light pink with dark red text instead of dark red, so they are easier on the eyes",
+      "Installs over 1.6.6 to 1.7.1 as a normal update - no need to uninstall",
+    ],
+    notesTl: [
+      "Mapusyaw na rosas na may madilim na pulang teksto na ang mga kahon ng babala at paalala sa halip na madilim na pula, para mas magaan sa mata",
+      "Mai-install sa ibabaw ng 1.6.6 hanggang 1.7.1 bilang karaniwang update - hindi na kailangang i-uninstall",
+    ],
+    file: "https://github.com/Cedsss/bioleaf-releases/releases/download/v1.7.2/BioLeaf-v1.7.2.apk",
+    sizeMB: 211,
+  },
+  {
     version: "1.7.1",
     date: "2026-12-12",
     title: "Updated plant health benefits",
