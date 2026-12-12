@@ -22,6 +22,23 @@ export const MIN_SUPPORTED_VERSION = "1.0.0";
 
 export const releases: Release[] = [
   {
+    version: "1.7.0",
+    date: "2026-12-12",
+    title: "Warnings for poisonous look-alike plants",
+    notes: [
+      "After a scan, a red warning now appears when the plant has a poisonous look-alike, with its photo and how to tell them apart",
+      "Bawang: Rain lily. Akapulko: Senna siamea. Lagundi: Cassava (Kamoteng kahoy). Yerba Buena: Pennyroyal",
+      "Installs over 1.6.6 to 1.6.9 as a normal update - no need to uninstall",
+    ],
+    notesTl: [
+      "Pagkatapos mag-scan, may lalabas na pulang babala kapag may nakalalasong kahawig ang halaman, kasama ang larawan nito at kung paano sila pagkakaibahin",
+      "Bawang: Rain lily. Akapulko: Senna siamea. Lagundi: Kamoteng kahoy. Yerba Buena: Pennyroyal",
+      "Mai-install sa ibabaw ng 1.6.6 hanggang 1.6.9 bilang karaniwang update - hindi na kailangang i-uninstall",
+    ],
+    file: "https://github.com/Cedsss/bioleaf-releases/releases/download/v1.7.0/BioLeaf-v1.7.0.apk",
+    sizeMB: 211,
+  },
+  {
     version: "1.6.9",
     date: "2026-11-26",
     title: "New, more accurate plant-recognition model",
