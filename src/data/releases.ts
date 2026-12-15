@@ -22,6 +22,23 @@ export const MIN_SUPPORTED_VERSION = "1.0.0";
 
 export const releases: Release[] = [
   {
+    version: "1.7.3",
+    date: "2026-12-15",
+    title: "Clearer medical disclaimers",
+    notes: [
+      "New disclaimer on each plant's Uses tab: these are traditional uses only, do not stop prescribed medicine without your doctor, and see a healthcare professional if symptoms are severe, persist or worsen",
+      "New disclaimer on the Recommendations screen, in the same spirit",
+      "Installs over 1.6.6 to 1.7.2 as a normal update - no need to uninstall",
+    ],
+    notesTl: [
+      "Bagong paalala sa tab na Gamit ng bawat halaman: tradisyonal na gamit lamang ang mga ito, huwag ihinto ang iniresetang gamot nang walang payo ng doktor, at kumonsulta sa healthcare professional kung malubha, nagpapatuloy o lumalala ang sintomas",
+      "Bagong paalala sa screen ng Mga Rekomendasyon, sa parehong layunin",
+      "Mai-install sa ibabaw ng 1.6.6 hanggang 1.7.2 bilang karaniwang update - hindi na kailangang i-uninstall",
+    ],
+    file: "https://github.com/Cedsss/bioleaf-releases/releases/download/v1.7.3/BioLeaf-v1.7.3.apk",
+    sizeMB: 211,
+  },
+  {
     version: "1.7.2",
     date: "2026-12-12",
     title: "Lighter warning boxes",
